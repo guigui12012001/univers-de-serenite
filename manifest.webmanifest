@@ -1,0 +1,14 @@
+{
+  "name": "Univers de Sérénité",
+  "short_name": "Sérénité",
+  "description": "Musique douce, sons de la nature et relaxation.",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b171d",
+  "theme_color": "#0b171d",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
